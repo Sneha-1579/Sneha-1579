@@ -40,6 +40,10 @@
 <a href="https://github.com/Sneha-1579">
 <img src="https://skillicons.dev/icons?i=github" height="40"/>
 </a>
+<p align="center">
+<a href="https://www.linkedin.com/in/sneha-tripathi-498b72313/">
+<img src="https://skillicons.dev/icons?i=linkedin" height="40"/>
+</a>
 </p>
 
 ---
